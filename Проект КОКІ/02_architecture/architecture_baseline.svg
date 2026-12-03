@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+<rect width="1600" height="1000" fill="#fffaf6"/>
+<text x="45" y="38" font-family="Arial, sans-serif" font-size="28" font-weight="bold" fill="#17212b" text-anchor="start">Архітектурна схема — BASELINE</text>
+<text x="45" y="60" font-family="Arial, sans-serif" font-size="15" font-weight="normal" fill="#17212b" text-anchor="start">Базовий стан: модель із недостатньою сегментацією; віддалений доступ підрядника позначено як умовний.</text>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#a05a2c"/></marker></defs>
+<rect x="45" y="80" width="300" height="300" rx="14" fill="#fff0e5" fill-opacity="0.82" stroke="#b77a49" stroke-width="2"/>
+<text x="59" y="107" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#17212b" text-anchor="start">ZONE-01 · Технологічний процес</text>
+<rect x="63" y="135" width="264" height="58" rx="8" fill="#ffffff" stroke="#b77a49" stroke-width="1.4"/>
+<text x="73" y="156" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#17212b" text-anchor="start">A-01</text>
+<text x="73" y="177" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#17212b" text-anchor="start">Резервуар</text>
+<rect x="63" y="205" width="264" height="58" rx="8" fill="#ffffff" stroke="#b77a49" stroke-width="1.4"/>
+<text x="73" y="226" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#17212b" text-anchor="start">A-02</text>
+<text x="73" y="245" font-family="Arial, sans-serif" font-size="12" font-weight="normal" fill="#17212b" text-anchor="start">Насос / виконавчий</text>
+<text x="73" y="261" font-family="Arial, sans-serif" font-size="12" font-weight="normal" fill="#17212b" text-anchor="start">механізм</text>
+<rect x="63" y="275" width="264" height="58" rx="8" fill="#ffffff" stroke="#b77a49" stroke-width="1.4"/>
+<text x="73" y="296" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#17212b" text-anchor="start">A-03</text>
+<text x="73" y="317" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#17212b" text-anchor="start">Трубопровід</text>
+<rect x="390" y="80" width="360" height="390" rx="14" fill="#fff0e5" fill-opacity="0.82" stroke="#b77a49" stroke-width="2"/>
+<text x="404" y="107" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#17212b" text-anchor="start">ZONE-02 · Польові пристрої та керування</text>
+<rect x="408" y="135" width="145" height="58" rx="8" fill="#ffffff" stroke="#b77a49" stroke-width="1.4"/>
+<text x="418" y="156" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#17212b" text-anchor="start">A-04</text>
+<text x="418" y="177" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#17212b" text-anchor="start">Датчик рівня</text>
+<rect x="585" y="135" width="145" height="58" rx="8" fill="#ffffff" stroke="#b77a49" stroke-width="1.4"/>
+<text x="595" y="156" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#17212b" text-anchor="start">A-05</text>
+<text x="595" y="177" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#17212b" text-anchor="start">Датчик тиску</text>
+<rect x="455" y="230" width="230" height="64" rx="8" fill="#ffffff" stroke="#b77a49" stroke-width="1.4"/>
+<text x="465" y="251" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#17212b" text-anchor="start">A-06</text>
+<text x="465" y="272" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#17212b" text-anchor="start">PLC</text>
+<rect x="820" y="80" width="330" height="300" rx="14" fill="#fff0e5" fill-opacity="0.82" stroke="#b77a49" stroke-width="2"/>
+<text x="834" y="107" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#17212b" text-anchor="start">ZONE-03 · Оперативний контроль</text>
+<rect x="842" y="150" width="125" height="62" rx="8" fill="#ffffff" stroke="#b77a49" stroke-width="1.4"/>
+<text x="852" y="171" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#17212b" text-anchor="start">A-07</text>
+<text x="852" y="192" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#17212b" text-anchor="start">HMI</text>
+<rect x="995" y="150" width="130" height="62" rx="8" fill="#ffffff" stroke="#b77a49" stroke-width="1.4"/>
+<text x="1005" y="171" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#17212b" text-anchor="start">A-08</text>
+<text x="1005" y="192" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#17212b" text-anchor="start">SCADA</text>
+<rect x="820" y="475" width="330" height="180" rx="14" fill="#fff0e5" fill-opacity="0.82" stroke="#b77a49" stroke-width="2"/>
+<text x="834" y="502" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#17212b" text-anchor="start">ZONE-04 · Інженерне обслуговування</text>
+<rect x="850" y="540" width="270" height="62" rx="8" fill="#ffffff" stroke="#b77a49" stroke-width="1.4"/>
+<text x="860" y="561" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#17212b" text-anchor="start">A-09</text>
+<text x="860" y="582" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#17212b" text-anchor="start">Інженерна станція</text>
+<rect x="1240" y="80" width="300" height="235" rx="14" fill="#fff0e5" fill-opacity="0.82" stroke="#b77a49" stroke-width="2"/>
+<text x="1254" y="107" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#17212b" text-anchor="start">ZONE-05 · Зовнішній доступ</text>
+<rect x="1260" y="140" width="260" height="52" rx="8" fill="#ffffff" stroke="#b77a49" stroke-width="1.4"/>
+<text x="1270" y="161" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#17212b" text-anchor="start">Підрядник</text>
+<text x="1270" y="182" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#17212b" text-anchor="start">Зовнішній користувач</text>
+<rect x="1260" y="205" width="260" height="58" rx="8" fill="#ffffff" stroke="#b77a49" stroke-width="1.4"/>
+<text x="1270" y="226" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#17212b" text-anchor="start">A-11</text>
+<text x="1270" y="247" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#17212b" text-anchor="start">Точка входу / VPN*</text>
+<line x1="650" y1="130" x2="520" y2="180" stroke="#a05a2c" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="510.0" y="137.0" width="150" height="32" rx="5" fill="#fffaf6" stroke="#a05a2c" stroke-width="0.7"/>
+<text x="585.0" y="150.0" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#a05a2c" text-anchor="middle">FL-01</text>
+<text x="585.0" y="163.0" font-family="Arial, sans-serif" font-size="10" font-weight="normal" fill="#17212b" text-anchor="middle">Рівень</text>
+<line x1="650" y1="225" x2="520" y2="260" stroke="#a05a2c" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="510.0" y="224.5" width="150" height="32" rx="5" fill="#fffaf6" stroke="#a05a2c" stroke-width="0.7"/>
+<text x="585.0" y="237.5" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#a05a2c" text-anchor="middle">FL-02</text>
+<text x="585.0" y="250.5" font-family="Arial, sans-serif" font-size="10" font-weight="normal" fill="#17212b" text-anchor="middle">Тиск</text>
+<line x1="470" y1="350" x2="300" y2="270" stroke="#a05a2c" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="310.0" y="292.0" width="150" height="32" rx="5" fill="#fffaf6" stroke="#a05a2c" stroke-width="0.7"/>
+<text x="385.0" y="305.0" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#a05a2c" text-anchor="middle">FL-03</text>
+<text x="385.0" y="318.0" font-family="Arial, sans-serif" font-size="10" font-weight="normal" fill="#17212b" text-anchor="middle">Керувальний вплив</text>
+<line x1="650" y1="330" x2="820" y2="210" stroke="#a05a2c" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="660.0" y="252.0" width="150" height="32" rx="5" fill="#fffaf6" stroke="#a05a2c" stroke-width="0.7"/>
+<text x="735.0" y="265.0" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#a05a2c" text-anchor="middle">FL-04</text>
+<text x="735.0" y="278.0" font-family="Arial, sans-serif" font-size="10" font-weight="normal" fill="#17212b" text-anchor="middle">Телеметрія / стани / трив</text>
+<line x1="820" y1="275" x2="650" y2="390" stroke="#a05a2c" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="660.0" y="314.5" width="150" height="32" rx="5" fill="#fffaf6" stroke="#a05a2c" stroke-width="0.7"/>
+<text x="735.0" y="327.5" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#a05a2c" text-anchor="middle">FL-05</text>
+<text x="735.0" y="340.5" font-family="Arial, sans-serif" font-size="10" font-weight="normal" fill="#17212b" text-anchor="middle">Команди оператора</text>
+<line x1="820" y1="555" x2="650" y2="420" stroke="#a05a2c" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="660.0" y="469.5" width="150" height="32" rx="5" fill="#fffaf6" stroke="#a05a2c" stroke-width="0.7"/>
+<text x="735.0" y="482.5" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#a05a2c" text-anchor="middle">FL-06</text>
+<text x="735.0" y="495.5" font-family="Arial, sans-serif" font-size="10" font-weight="normal" fill="#17212b" text-anchor="middle">Налаштування / сервіс</text>
+<line x1="980" y1="190" x2="980" y2="40" stroke="#a05a2c" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="905.0" y="97.0" width="150" height="32" rx="5" fill="#fffaf6" stroke="#a05a2c" stroke-width="0.7"/>
+<text x="980.0" y="110.0" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#a05a2c" text-anchor="middle">FL-07</text>
+<text x="980.0" y="123.0" font-family="Arial, sans-serif" font-size="10" font-weight="normal" fill="#17212b" text-anchor="middle">Параметри / тривоги до оп</text>
+<line x1="1240" y1="245" x2="1150" y2="550" stroke="#a05a2c" stroke-width="2" marker-end="url(#arrow)" stroke-dasharray="7 5"/>
+<rect x="1120.0" y="379.5" width="150" height="32" rx="5" fill="#fffaf6" stroke="#a05a2c" stroke-width="0.7"/>
+<text x="1195.0" y="392.5" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#a05a2c" text-anchor="middle">FL-08</text>
+<text x="1195.0" y="405.5" font-family="Arial, sans-serif" font-size="10" font-weight="normal" fill="#17212b" text-anchor="middle">Віддалений доступ — умовн</text>
+<line x1="355" y1="90" x2="355" y2="450" stroke="#7b3f98" stroke-width="2.5" stroke-dasharray="9 6"/>
+<rect x="330" y="98" width="62" height="24" rx="4" fill="#ffffff" stroke="#7b3f98"/>
+<text x="361" y="114" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#7b3f98" text-anchor="middle">TB-01</text>
+<line x1="785" y1="90" x2="785" y2="420" stroke="#7b3f98" stroke-width="2.5" stroke-dasharray="9 6"/>
+<rect x="760" y="98" width="62" height="24" rx="4" fill="#ffffff" stroke="#7b3f98"/>
+<text x="791" y="114" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#7b3f98" text-anchor="middle">TB-02</text>
+<line x1="790" y1="465" x2="790" y2="665" stroke="#7b3f98" stroke-width="2.5" stroke-dasharray="9 6"/>
+<rect x="765" y="473" width="62" height="24" rx="4" fill="#ffffff" stroke="#7b3f98"/>
+<text x="796" y="489" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#7b3f98" text-anchor="middle">TB-03</text>
+<line x1="1205" y1="90" x2="1205" y2="620" stroke="#7b3f98" stroke-width="2.5" stroke-dasharray="9 6"/>
+<rect x="1180" y="98" width="62" height="24" rx="4" fill="#ffffff" stroke="#7b3f98"/>
+<text x="1211" y="114" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#7b3f98" text-anchor="middle">TB-04</text>
+<text x="45" y="735" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#17212b" text-anchor="start">Примітки</text>
+<text x="45" y="765" font-family="Arial, sans-serif" font-size="15" font-weight="normal" fill="#17212b" text-anchor="start">• A-11 і FL-08 — умовна модель віддаленого доступу підрядника; підтвердити за стендом.</text>
+<text x="45" y="790" font-family="Arial, sans-serif" font-size="15" font-weight="normal" fill="#17212b" text-anchor="start">• Інтерфейси датчиків і насоса не визначені; не приписувати їм конкретний протокол.</text>
+<text x="45" y="815" font-family="Arial, sans-serif" font-size="15" font-weight="normal" fill="#17212b" text-anchor="start">• У Baseline сегментація може бути недостатньою; схема не означає, що всі зони вже фізично ізольовані.</text>
+<line x1="45" y1="900" x2="110" y2="900" stroke="#a05a2c" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="120" y="905" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#17212b" text-anchor="start">потік даних / керування</text>
+<line x1="380" y1="900" x2="445" y2="900" stroke="#7b3f98" stroke-width="2.5" stroke-dasharray="9 6"/>
+<text x="455" y="905" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#17212b" text-anchor="start">межа довіри</text>
+<line x1="650" y1="900" x2="715" y2="900" stroke="#a05a2c" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="725" y="905" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#17212b" text-anchor="start">умовний / потребує підтвердження</text>
+<text x="45" y="965" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#17212b" text-anchor="start">Модель навчального стенда · синтетичні параметри · не схема реального об’єкта</text>
+</svg>
